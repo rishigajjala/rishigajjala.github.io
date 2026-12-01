@@ -93,6 +93,14 @@ description: Founding researcher at Pramaana Labs, pushing LLMs to their limits 
             <td>with <a href="https://people.ucd.ie/deepak.ajwani" target="_blank" rel="noopener noreferrer">Deepak Ajwani</a>, <a href="https://rajivraman.weebly.com/" target="_blank" rel="noopener noreferrer">Rajiv Raman</a> and <a href="https://nyuad.nyu.edu/en/academics/divisions/science/faculty/saurabh-ray.html" target="_blank" rel="noopener noreferrer">Saurabh Ray</a></td>
             <td><a class="venue" href="https://arxiv.org/abs/2606.17854" target="_blank" rel="noopener noreferrer">SODA 2027</a><a class="pub-note" href="https://link.springer.com/article/10.1007/BF03008396" target="_blank" rel="noopener noreferrer">Disproves a 60-year-old conjecture</a></td>
           </tr>
+          <tr data-topics="Quantum Computing">
+            <td>
+              <strong>Two-copy nondistillability of Werner states: sharp partial-trace inequalities and finite-copy extensions</strong>
+              <div class="pub-tags-line"></div>
+            </td>
+            <td>with <a href="https://quics.umd.edu/people/kishor-bharti" target="_blank" rel="noopener noreferrer">Kishor Bharti</a> and <a href="https://www.tii.ae/team/tobias-haug" target="_blank" rel="noopener noreferrer">Tobias Haug</a></td>
+            <td><a class="venue" href="https://arxiv.org/abs/2607.24479" target="_blank" rel="noopener noreferrer">QIP 2027</a><a class="pub-note" href="https://kcik.ug.edu.pl/kcik-awards/" target="_blank" rel="noopener noreferrer">Solves KCiK Golden Award problem</a></td>
+          </tr>
           <tr data-topics="Computational Geometry, Graph Theory, SAT Solvers">
             <td>
               <strong>Geometric Graph Representations via Compact SAT Encodings</strong>
@@ -156,14 +164,6 @@ description: Founding researcher at Pramaana Labs, pushing LLMs to their limits 
             </td>
             <td>with <a href="https://www.ku.ac.ae/college-people/khaled-elbassioni" target="_blank" rel="noopener noreferrer">Khaled Elbassioni</a> and <a href="https://nyuad.nyu.edu/en/academics/divisions/science/faculty/saurabh-ray.html" target="_blank" rel="noopener noreferrer">Saurabh Ray</a></td>
             <td><a class="venue" href="https://arxiv.org/abs/2607.28062" target="_blank" rel="noopener noreferrer">Preprint</a><a class="pub-note" href="https://doi.org/10.1007/3-540-45253-2_20" target="_blank" rel="noopener noreferrer">Closes several decades-old questions on Geometric Stabbing</a></td>
-          </tr>
-          <tr data-topics="Quantum Computing">
-            <td>
-              <strong>Two-copy nondistillability of Werner states: sharp partial-trace inequalities and finite-copy extensions</strong>
-              <div class="pub-tags-line"></div>
-            </td>
-            <td>with <a href="https://quics.umd.edu/people/kishor-bharti" target="_blank" rel="noopener noreferrer">Kishor Bharti</a> and <a href="https://www.tii.ae/team/tobias-haug" target="_blank" rel="noopener noreferrer">Tobias Haug</a></td>
-            <td><a class="venue" href="https://arxiv.org/abs/2607.24479" target="_blank" rel="noopener noreferrer">QIP 2027</a><a class="pub-note" href="https://kcik.ug.edu.pl/kcik-awards/" target="_blank" rel="noopener noreferrer">Solves KCiK Golden Award problem</a></td>
           </tr>
           <tr data-topics="Lean Verified, Number Theory">
             <td>

@@ -163,7 +163,7 @@ description: Founding researcher at Pramaana Labs, pushing LLMs to their limits 
               <div class="pub-tags-line"></div>
             </td>
             <td>with <a href="https://quics.umd.edu/people/kishor-bharti" target="_blank" rel="noopener noreferrer">Kishor Bharti</a> and <a href="https://www.tii.ae/team/tobias-haug" target="_blank" rel="noopener noreferrer">Tobias Haug</a></td>
-            <td><a class="venue" href="https://arxiv.org/abs/2607.24479" target="_blank" rel="noopener noreferrer">QIP 2027 (Long Talk)</a><a class="pub-note" href="https://kcik.ug.edu.pl/kcik-awards/" target="_blank" rel="noopener noreferrer">Solves KCiK Golden Award problem</a></td>
+            <td><a class="venue" href="https://arxiv.org/abs/2607.24479" target="_blank" rel="noopener noreferrer">QIP 2027</a><a class="pub-note" href="https://kcik.ug.edu.pl/kcik-awards/" target="_blank" rel="noopener noreferrer">Solves KCiK Golden Award problem</a></td>
           </tr>
           <tr data-topics="Lean Verified, Number Theory">
             <td>

@@ -123,7 +123,7 @@ description: Founding researcher at Pramaana Labs, pushing LLMs to their limits 
               <div class="pub-tags-line"></div>
             </td>
             <td>with <a href="https://rajivraman.weebly.com/" target="_blank" rel="noopener noreferrer">Rajiv Raman</a> and <a href="https://nyuad.nyu.edu/en/academics/divisions/science/faculty/saurabh-ray.html" target="_blank" rel="noopener noreferrer">Saurabh Ray</a></td>
-            <td><a class="venue" href="https://arxiv.org/abs/2612.06102" target="_blank" rel="noopener noreferrer">Preprint</a></td>
+            <td><a class="venue" href="https://arxiv.org/abs/2612.06102" target="_blank" rel="noopener noreferrer">Preprint</a><a class="pub-note" href="https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.APPROX-RANDOM.2015.1" target="_blank" rel="noopener noreferrer">Resolves the axis-parallel-cut version of Pach and Tardos’s 26-year-old cutting-glass problem</a></td>
           </tr>
           <tr data-topics="Approximation Algorithms, Data Compression">
             <td>

@@ -13,7 +13,7 @@ description: Founding researcher at Pramaana Labs, pushing LLMs to their limits 
         <a href="https://pramaanalabs.ai/" target="_blank" rel="noopener noreferrer">Pramaana Labs</a>.
         Prior to this, I spent a wonderful decade doing theoretical computer science
         across NYU Abu Dhabi, IISc Bengaluru, and IIT Delhi for my postdoc, PhD, and bachelor’s degree,
-        respectively. I enjoy pushing LLMs to their limits on math.
+        respectively. I enjoy <em>pushing</em> LLMs to their limits on math.
       </p>
       <div class="hero-actions" aria-label="Profile links">
         <a class="button" href="https://scholar.google.com/citations?user=aXWXwMIAAAAJ&amp;hl=en&amp;oi=ao" target="_blank" rel="noopener noreferrer">Google Scholar</a>
